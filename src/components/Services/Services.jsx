@@ -18,7 +18,7 @@ function Services() {
             </p>
             <ul>
               <li>Relevamiento de requerimientos con clientes y usuarios.</li>
-              <li>Análisis de procesos actuales (AS-IS) y diseño de procesos futuros (TO-BE).</li>
+              <li>Análisis de procesos actuales y diseño de procesos futuros.</li>
               <li>Definición de alcance, MVP y roadmap.</li>
               <li>Acompañamiento a proyectos nuevos o en marcha.</li>
             </ul>
