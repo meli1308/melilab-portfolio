@@ -21,7 +21,7 @@ function Header() {
         </button>
 
         <nav className={`nav ${menuOpen ? "nav-open" : ""}`}>
-          <a href="#servicios">Proyectos y experiencia</a>
+          <a href="#servicios">Áreas de desarrollo</a>
           <a href="#servicios">Modalidad de contratación</a>
           <a href="#servicios">Servicios</a>
           <a href="#sobre-mi">Sobre mí</a>
