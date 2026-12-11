@@ -46,7 +46,7 @@ a {
 }
 
 .section-alt {
-  background: #020617;
+  background: #0a0d43f2;
 }
 
 .section h2 {
@@ -137,7 +137,7 @@ a {
   font-size: 0.9rem;
   text-transform: uppercase;
   letter-spacing: 0.15em;
-  color: #a5b4fc;
+  color: #ae2982;
   margin-bottom: 1rem;
 }
 
@@ -164,7 +164,7 @@ a {
 /* HERO CARD */
 
 .hero-card {
-  background: rgba(12, 15, 76, 0.95);
+  background:#0a0d43f2;
   border-radius: 1.5rem;
   padding: 2rem;
   border: 1px solid rgba(255,255,255,0.12);
@@ -242,7 +242,7 @@ a {
 }
 
 .card {
-  background: rgba(8, 15, 40, 0.96);
+  background: rgba(14, 26, 72, 0.96);
   border-radius: 1.4rem;
   padding: 2rem;
   border: 1px solid rgba(79, 70, 229, 0.15);
@@ -275,7 +275,7 @@ a {
 
 .card ul {
   padding-left: 1.2rem;
-  color: #d5dfeb;
+  color: #d5ebde;
 }
 
 .card li {
@@ -297,7 +297,7 @@ a {
   position: relative;
   padding-left: 1.7rem;
   margin-bottom: 0.8rem;
-  color: #d0dae7;
+  color: #e7d0e6;
 }
 
 .check-list li::before {
@@ -321,7 +321,7 @@ a {
 }
 
 .contact-form {
-  background: rgba(5, 10, 30, 0.95);
+  background: #0a0d43f2;
   border-radius: 1.5rem;
   padding: 2rem;
   border: 1px solid rgba(202, 121, 176, 0.195);
@@ -338,16 +338,16 @@ a {
 .contact-form input,
 .contact-form textarea {
   border-radius: 0.8rem;
-  border: 1px solid rgba(255,255,255,0.08);
+  border: 1px solid rgba(121, 31, 31, 0.08);
   padding: 0.9rem;
-  background: #020617;
+  background: #040c30;
   color: white;
 }
 
 .contact-form input:focus,
 .contact-form textarea:focus {
   outline: none;
-  border-color: #4f46e5;
+  border-color: #0a0d43f2;
 }
 
 /* FOOTER */
@@ -363,7 +363,7 @@ a {
   flex-direction: column;
   gap: 1rem;
   font-size: 0.9rem;
-  color: #9ca3af;
+  color: #9cafa5;
 }
 
 .footer-links {
@@ -479,4 +479,259 @@ footer a {
 }
 .services-section {
   padding-top: 1.5rem;
+}
+
+/* SECCION PROYECTOS Y EXPERIENCIA */
+
+.experiencia {
+  background: #061a30;
+  padding: 110px 7%;
+  color: #f5f6ff;
+}
+
+.experiencia-container {
+  max-width: 1200px;
+  margin: auto;
+}
+
+.section-label {
+  color: #9b8cff;
+  font-size: 13px;
+  letter-spacing: 3px;
+  font-weight: 600;
+}
+
+.experiencia h2 {
+  font-size: clamp(32px, 5vw, 48px);
+  margin: 20px 0;
+  font-weight: 700;
+}
+
+.experiencia-intro {
+  max-width: 750px;
+  color: #b9c6dc;
+  font-size: 17px;
+  line-height: 1.8;
+  margin-bottom: 55px;
+}
+
+.proyectos-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 24px;
+}
+
+.proyecto-card {
+  background: linear-gradient(
+    145deg,
+    #111849,
+    #0b1635
+  );
+  border: 1px solid rgba(139, 92, 246, 0.25);
+  border-radius: 18px;
+  padding: 32px;
+  transition: all 0.3s ease;
+}
+
+.proyecto-card:hover {
+  transform: translateY(-6px);
+  border-color: #8461ed;
+  box-shadow: 0 12px 35px rgba(80, 50, 180, 0.18);
+}
+
+.proyecto-numero {
+  color: #a18aff;
+  font-size: 14px;
+  letter-spacing: 2px;
+  font-weight: 700;
+}
+
+.proyecto-card h3 {
+  font-size: 21px;
+  margin: 20px 0 14px;
+  color: #ffffff;
+}
+
+.proyecto-card p {
+  color: #bac6dc;
+  font-size: 15px;
+  line-height: 1.8;
+}
+
+.experiencia-cierre {
+  margin-top: 55px;
+  padding: 28px;
+  border-left: 3px solid #8260ed;
+  background: rgba(80, 60, 160, 0.10);
+  border-radius: 0 12px 12px 0;
+}
+
+.experiencia-cierre p {
+  color: #d0d5ed;
+  line-height: 1.8;
+  font-size: 16px;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 768px) {
+  .experiencia {
+    padding: 75px 6%;
+  }
+
+  .proyectos-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .proyecto-card {
+    padding: 25px;
+  }
+.experiencia-container {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.experiencia-container h2 {
+  text-align: center;
+  width: 100%;
+}
+
+.experiencia-container .experiencia-intro {
+  display: block;
+  width: 100%;
+  max-width: 750px;
+  margin: 20px auto 55px;
+  text-align: center !important;
+  color: #b9c6dc;
+  font-size: 17px;
+  line-height: 1.8;
+  box-sizing: border-box;
+}
+ 
+}
+.proyecto-card:last-child {
+  grid-column: 1 / -1;
+  width: calc(50% - 12px);
+  justify-self: center;
+}
+
+.contratacion {
+  background: #061a30;
+  padding: 100px 7%;
+  color: #f5f6ff;
+}
+
+.contratacion-container {
+  max-width: 1100px;
+  margin: auto;
+  text-align: center;
+}
+
+.contratacion h2 {
+  font-size: clamp(30px, 4vw, 44px);
+  margin: 20px 0;
+}
+
+.contratacion-intro {
+  max-width: 750px;
+  margin: 0 auto 45px;
+  color: #bac6dc;
+  line-height: 1.8;
+}
+
+.contratacion-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 22px;
+}
+
+.contratacion-card {
+  text-align: left;
+  padding: 30px;
+  background: linear-gradient(145deg, #111849, #0b1635);
+  border: 1px solid rgba(139, 92, 246, .25);
+  border-radius: 18px;
+  transition: .3s ease;
+}
+
+.contratacion-card:hover {
+  transform: translateY(-5px);
+  border-color: #8461ed;
+}
+
+.contratacion-card h3 {
+  font-size: 20px;
+  margin-bottom: 14px;
+}
+
+.contratacion-card p {
+  color: #aba4bb;
+  line-height: 1.8;
+  font-size: 15px;
+}
+
+.contratacion-cta {
+  margin-top: 55px;
+  padding: 40px 20px;
+  background: rgba(80, 60, 160, .12);
+  border: 1px solid rgba(139, 92, 246, .2);
+  border-radius: 18px;
+}
+
+.contratacion-cta p {
+  color: #bac6dc;
+  line-height: 1.8;
+}
+
+.contratacion-btn {
+  display: inline-block;
+  margin-top: 18px;
+  padding: 14px 28px;
+  border-radius: 30px;
+  background: #5946d4;
+  color: white;
+  text-decoration: none;
+  transition: .3s;
+}
+
+.contratacion-btn:hover {
+  background: #755fe9;
+}
+
+@media (max-width: 768px) {
+  .contratacion {
+    padding: 70px 6%;
+  }
+
+  .contratacion-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* ICONOS DE CONTRATACION MEILAB */
+
+.contratacion-icon {
+  width: 54px;
+  height: 54px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: rgba(111, 78, 220, 0.15);
+  border: 1px solid rgba(151, 119, 255, 0.25);
+  border-radius: 14px;
+  margin-bottom: 22px;
+  color: #a18aff;
+  transition: all 0.3s ease;
+}
+
+.contratacion-icon svg {
+  width: 27px;
+  height: 27px;
+}
+
+.contratacion-card:hover .contratacion-icon {
+  background: rgba(111, 78, 220, 0.30);
+  border-color: #9675ff;
+  color: #c1aaff;
+  transform: scale(1.08);
 }
