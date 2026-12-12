@@ -609,11 +609,14 @@ footer a {
 }
  
 }
+
 .proyecto-card:last-child {
   grid-column: 1 / -1;
-  width: calc(50% - 12px);
-  justify-self: center;
+  width: 100%;
+  justify-self: stretch;
+  box-sizing: border-box;
 }
+
 
 .contratacion {
   background: #061a30;
@@ -707,6 +710,7 @@ footer a {
     grid-template-columns: 1fr;
   }
 }
+
 
 /* ICONOS DE CONTRATACION MEILAB */
 
